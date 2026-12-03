@@ -1,0 +1,159 @@
+<div style="margin-top:10px;">
+    <div id="c2" style="float: right; width:150px; height:100%; width:150px">
+        <a href="https://www.github.com/madhukumarseshadri/talkweb3">
+            <img src="/5volt/img/GitHub_Logo.png"
+                style="width:100%;height:100%;border-radius: 5px;background-color: #fff;"></img>
+        </a>
+        <h5 style="margin-left: 10px;"">
+            <div>
+                <a href=" https://www.madhu.ink/blog/software/why-talkweb-for-python-web-development/">
+            Why Talkweb?
+            </a>
+    </div>
+    <div>
+        <a href="https://www.youtube.com/watch?v=Dh000mkLYSI">
+            Introduction
+        </a>
+    </div>
+    <div>
+        <a href="https://www.youtube.com/watch?v=bk5Bjaa4HHo">
+            Building a web app
+        </a>
+    </div>
+    </h5>
+</div>
+<div id="c1" style="margin-right:160px">
+    <h1>Talkweb</h1>
+    <h2>
+        A python web framework for building web apps
+    </h2>
+    <div id="3pack">
+        It has three python packages,
+        <ul>
+            <li><a href="https://pypi.org/project/talkweb/">talkweb</a>
+                - package to convert html to objects and work on the
+                object tree</li>
+            <li><a href="https://pypi.org/project/talkback/">talkback</a>
+                - write responders to url requests </li>
+            <li><a href="https://pypi.org/project/talksql">talksql</a>
+                - get your sql work quickly done
+            </li>
+        </ul>
+    </div>
+    <div style="height:15px"></div>
+    <div id="install">
+        <h3>
+            Installation
+        </h3>
+        <code>pip install talkweb
+pip install talkback
+pip install talksql
+</code>
+        <div style="height: 10px;"></div>
+        <p>
+            Or download releases from <a href="https://www.github.com/madhukumarseshadri/talkweb3">github</a>
+            and
+            install the
+            packages.
+            You can get the examples app to see requests/responses.
+        </p>
+        <code>python setup.py install #from talkback directory
+python setup.py install #from talkweb directory
+python setup.py install #from talksql directory
+</code>
+    </div>
+    <div id="talkweb">
+        <h3 style="margin-top: 10px;">
+            Talkweb
+        </h3>
+        <h4>
+            Templates or Objects - Talkweb likes HTML as Object tree (DOM).
+        </h4>
+        <code>from talkweb import *
+roots = h2o(htmlfile)
+#assuming htmlfile has &lt;!Doctype html&gt;&lt;html&gt;&lt;div id="x"&gt;&lt;/div&gt;&lt;/html&gt;
+
+#cell is a node
+x = roots[1].findcellbyid("x") 
+widget = h2o(widgethtmlfile)
+
+for cell in widget:
+    x.addcell(cell)
+
+html=''
+for root in roots:
+    html += root.html()
+print(html)
+</code>
+        <div style="height:10px"></div>
+        <p>
+            Like it, then you will like talkweb. Otherwise, leave you to template and its rules.
+        </p>
+    </div>
+    <div id="talkback">
+        <h3>
+            Talkback
+        </h3>
+        <h4>
+            URL mapped to functions or objects - Talkweb likes Objects called responders.
+        </h4>
+        <p>
+            A responder framework to make a python class in separate module as a responder. It spoon feeds
+            environment,
+            http
+            requests data to the responder and does some basic session management. It refers and implements some
+            parts
+            of
+            some RFCs below.
+        <ul>
+            <li><a href="http://www.ietf.org/rfc/rfc2616.txt">RFC 2616 - HyperText Transfer Protocol (RFC2616
+                    4.2)</a>
+            </li>
+            <li><a href="https://tools.ietf.org/html/rfc1867">RFC 1867 - Form based file upload</a></li>
+            <li><a href="https://tools.ietf.org/html/rfc2854">RFC 2854 - obseletes 1867</a></li>
+            <li><a href="https://tools.ietf.org/html/rfc2965">RFC 2965 - defines Cookie protocols over http response
+                    header
+                    protocols on RFC 2616 4.2</a></li>
+        </ul>
+        </p>
+        <code>from wsgitalkback import uiresponder
+
+class myresponder(uiresponder):
+    def respond(self):
+        return [bytes(str(self.environ),"utf-8")]
+        </code>
+        <p>
+        Always can add more features. If you like it, contribute if you see new needs.
+        </p>
+    </div>
+    <div id="talksql">
+        <h3>
+            Talksql
+        </h3>
+        <h4 style="margin-bottom: 10px;">
+            Get your sql work done using this util package.
+        </h4>
+        <code>ipcfg = {
+    'user': '',
+    'password': '',
+    'host': '1',
+    'db':'' }
+
+from talksql import *
+
+con = ipconnect(ipcfg)
+sql = "select * from sometable"
+#xec/rs executes the sql and returns the resultset in rs with cursor in c  
+rs,c=xecrs(con,sql)
+#insert/update/delete
+data=(,) #substituitions of %s in sql string
+xec(con,sql,data)
+    </code>
+        <p>
+            Like it. You can use it against any database, all you need xec, xecrs and large resultsets, use cursor,
+            skeleton
+            code.
+        </p>
+    </div>
+</div>
+</div>

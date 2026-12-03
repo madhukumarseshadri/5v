@@ -1,0 +1,25 @@
+<div id="portfolio-fixed" class="fixed" style="display:none;">
+	<div style="display:flex; justify-content:center; width: 100%;height: 100%;">
+		<div style="position: relative;width:960px;">
+			<img src="" width="100%" height="100%">
+			</img>
+			
+		</div>
+	</div>
+</div>
+<script>
+	var nodes = document.querySelectorAll(".img");
+	for (var i=0;i<nodes.length;i++) {
+		nodes[i].addEventListener('click', function(e){ 
+			var fixed = document.getElementById("portfolio-fixed")
+			fixed.style.display="block"
+			var img = document.querySelector("#portfolio-fixed img")
+			console.debug(img,img.src,this,this.src)
+			img.src = e.target.src;
+		})
+	}
+	var e = document.querySelector("#portfolio-fixed");
+	e.addEventListener('click',function(e) {
+		document.getElementById("portfolio-fixed").style.display="none"
+	})
+</script>

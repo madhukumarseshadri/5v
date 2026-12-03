@@ -1,0 +1,8 @@
+RewriteEngine on
+RewriteCond %{HTTP_HOST} ^madhu\.ink$ [OR]
+RewriteCond %{HTTP_HOST} ^www\.madhu\.ink$
+RewriteRule ^/?$ "https\:\/\/www\.madhu\.ink\/5volt\?r\=home" [R=302,L]
+# DO NOT REMOVE OR MODIFY. CLOUDLINUX ENV VARS CONFIGURATION BEGIN
+<IfModule Litespeed>
+</IfModule>
+# DO NOT REMOVE OR MODIFY. CLOUDLINUX ENV VARS CONFIGURATION END

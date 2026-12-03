@@ -1,0 +1,110 @@
+#edge { font-size: 61px;   
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(60,116,181);
+    background: linear-gradient(270deg, rgb(66,66,66),
+            rgb(60,116,181));
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+    margin-bottom: 20px;
+}
+
+#understand { font-size: 60px;   
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(141,211,251);
+    background: linear-gradient(270deg, rgb(141, 211, 251),
+    rgb(109,109,109));
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+    margin-bottom: 20px;
+}
+
+.flex-row { display: flex; justify-content: center; }
+.flex-row-left { display: flex; justify-content: left; }
+.clear { clear:both; }
+
+.tile { 
+    text-align: center; 
+    background-color: rgb(228,232,234); 
+    border-radius: 10px;
+    margin:6px; 
+    height:120px;
+    display: flex;
+    position: relative;
+}
+
+.tile div {
+    font-size: 31px;
+    position: absolute;
+    top:50%;
+    left:50%;
+    transform: translate(-50%,-50%);
+}
+
+.tile p {
+    font-size: 17px;
+    color:rgb(109,109,109)
+}
+
+#for {
+    font-size: 45px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    color: darkgray;
+    background: linear-gradient(270deg, black, gray);
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+    text-align: center;
+}
+
+#forweb {
+    margin-top: 10px;
+    font-size: 31px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+#foros {
+    margin-top: 20px;
+    font-size: 31px;
+    margin-bottom: 10px;
+    text-orientation: upright;
+    text-align: center;
+}
+
+#forml {
+    margin-top: 20px;
+    font-size: 31px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.header {
+    margin-top:10px;
+    font-size: 25px;
+    color:gray;
+    margin-bottom: 10px;
+}
+
+.flex-row-left .sizedtile {
+    text-align: center;
+    width:256px
+}
+
+.content {
+    font-size: 21px;
+}
+
+.content a { display:block;}
+
+.sizedbox { width: 200px; 
+        height:200px; 
+        border-radius: 3px; 
+        border: solid 1px rgb(69.69,69);
+        background: linear-gradient(270deg,gray,blue;
+}
+
+.glass { 
+    border:solid 1px backgroundcolor-lighter;
+    background: radial-gradient(bac);
+    background-color: rgb(207, 211, 202));
+}

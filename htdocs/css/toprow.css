@@ -1,0 +1,42 @@
+#toprow { height: 50px; 
+	font-size: 15px;
+	position: relative;
+	width:100%;
+  }
+
+#toprow-right { 
+	float:right;
+	height:100%;
+	padding-top: 12px;
+}
+
+#toprow-left { 
+	float:left;
+    height:100%
+}
+
+.tabbar { font-size: 16px; }
+
+.tabbar .item  { 
+	margin-left: 24px; 
+	display: inline-block;
+	color: #5970B2;
+	cursor: pointer;
+}
+
+.tabbar .item.active { 
+	border-bottom: solid 2px red;
+}
+
+.tabbar::after {
+	clear: both;
+ }
+
+ #me { 
+	font-family:Arial, Helvetica, sans-serif;
+	font-size: 16px;  
+	color: rgb(60,116,181);
+	padding-top: 12px;
+ }
+
+ #me #v { font-size: 20px; }

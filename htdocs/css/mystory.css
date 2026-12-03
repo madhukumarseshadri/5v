@@ -1,0 +1,14 @@
+.cut { 
+    font-size: 19px;
+    color: rgb(60,116,181);
+    background: linear-gradient(270deg, rgb(66,66,66),
+            rgb(60,116,181));
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+    display: inline-block;
+    border-bottom: solid 1px red;
+}
+
+.content { margin-top:10px; }
+.area { margin-top: 20px;}
+

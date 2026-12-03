@@ -1,0 +1,55 @@
+<div class="hcvc" style="width:400px;">
+	<div style="display:flex; justify-content: center;">
+		<div id="c1" style="width:50px;">
+			<div style="width:50px;height:50px;margin: auto;">
+				<a href="https://www.linkedin.com/in/madhus">
+					<img src="/5volt/img/LI-In-Bug.png" style="width:100%;height:100%"></img>
+				</a>
+			</div>
+		</div>
+		<div id="c2" style="width:20px;display: flex; flex-direction: column;">
+			<div style="border-right:solid 1px rgb(110,129,116);height:50px;"></div>
+		</div>
+		<div id="c3" style="width:300px; height:50px; position: relative;margin-left:20px;">
+			<div class="hcvc">
+				<canvas id="xc" width="300px" height="50px">
+				</canvas>
+			</div>
+		</div>
+	</div>
+	<script>
+		window.onload = function () {
+			var xc = document.getElementById("xc")
+			var ctx = xc.getContext('2d');
+			ctx.beginPath()
+
+			var name = "madhu"
+			var last = ".seshadri"
+			var at = "@"
+			var domain = "yahoo.com"
+
+			ctx.font = "21px arial"
+			ctx.textAlign = "left"
+			ctx.textBaseline = "middle"
+
+			ctx.fillStyle = "rgb(146,162,176)"
+			ctx.fillText(name + last + at + domain, 0, 25, 300)
+			ctx.closePath()
+
+			//
+			var me = document.getElementById("me");
+			me.style.color = "rgb(146,162,176)";
+		}
+	</script>
+	<div style="margin-top:50px">
+		<div id="who" style="margin-top: 25px">
+			Site designed and developed by Madhukumar Seshadri. Assembled and served using <a
+				href="/5v/talkweb">talkweb</a>.
+		</div>
+		<div id="copyright" style="margin-top: 20px">
+			Copyright &#169; 2021-2022 Madhukumar Seshadri. All rights reserved. Github, Linkedin logos are
+			copyright of
+			github and linkedin.
+		</div>
+	</div>
+</div>
